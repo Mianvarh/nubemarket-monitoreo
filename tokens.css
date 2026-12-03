@@ -1,9 +1,0 @@
-:root{
-  --lime:#c6f04f;--lime-strong:#b4e52e;--lime-soft:#eefbcf;--black:#0b0b0c;--dark:#2b2b2d;--dark-2:#39393c;
-  --canvas:#ececec;--card:#fff;--ink:#111213;--muted:#616467;--line:#d9dadb;
-  --steel:#7f9fb2;--steel-dark:#5f8095;--sky:#dfe9f6;--coral:#ef5f5a;--coral-soft:#ffd9d7;--amber:#ffc145;
-  --r-lg:28px;--r-md:22px;--r-sm:14px;--shadow:0 6px 24px #0b0b0c0f;
-  --ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1);--ease-drawer:cubic-bezier(.32,.72,0,1);
-  --font:Urbanist,"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
-  --topo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' fill='none' stroke='%230b0b0c' stroke-opacity='.09'%3E%3Cpath d='M-20 90c140-90 240 60 380 10S600-30 920 60M-20 130c150-80 250 70 400 20S620 20 920 110M-20 330c90 60 210-60 330 0s180 120 320 60 180-90 290-40M-20 370c90 60 220-50 340 10s190 110 320 50 170-80 280-30M-20 530c170-110 260 40 420-10s270-80 520 30'/%3E%3C/svg%3E")
-}
